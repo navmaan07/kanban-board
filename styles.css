@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 16px;
+}
+
+.input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.board {
+  display: flex;
+  gap: 16px;
+}
+
+.column {
+  flex: 1;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  min-height: 300px;
+}
+
+.column.over {
+  background: #eef2ff;
+}
+
+.task {
+  background: #f9fafb;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+.empty {
+  color: #888;
+  font-size: 14px;
+}
